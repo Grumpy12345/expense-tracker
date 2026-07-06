@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Expenses Tracker App</title>
+        <meta charset="utf-8">
+        <script src="script.js" defer></script>
+    </head>
+
+    <body>
+        <section class="heading">
+            <h1>CashSmart - Expenses Tracker</h1>
+            <a href="settings.html"> <!-- Insert settings icon here --> </a>
+        </section>
+
+        <section class="nav-bar">
+            <!-- Profile icon -->
+            <!-- Settings icon -->
+            <!-- Nav bar icon -->
+            <a href="#balance">Balance</a>
+            <a href="#income">Income</a>
+            <a href="#expenditures">Expenditures</a>
+            <a href="#investments">Investment</a>
+            <a href="#loans">Loans</a>
+            <a href="#history">History</a>
+        </section>
+
+        <section class="balance" id="balance">
+            <!-- Add icon here -->
+            <h2>Your Balance</h2>
+            <section class="balance-left">
+                <p>+$67</p>
+            </section>
+            <section class="balance-right">
+                <p>+$100</p>
+                <p>-$33</p>
+            </section>
+        </section>
+
+        <section class="income" id="income">
+            <!-- Add icon here -->
+            <h2>Income</h2>
+
+            <label for="currency">Currency: </label>
+            <select name="currency" id="currency">
+                <option value="usd">USD</option>
+                <option value="eur">EUR</option>
+                <option value="jpy">JPY</option>
+                <option value="gbp">GBP</option>
+                <option value="cny">CNY</option>
+                <option value="aud">AUD</option>
+            </select>
+
+            <label for="earnings-input">Earnings per payment period: </label>
+            <input type="number" id="earnings-input" name="earnings-input">
+
+            <label for="payment-length">Length of payment period: </label>
+            <select name="length" id="payment-length">
+                <option value="weekly">Weekly</option>
+                <option value="fortnightly">Fortnightly</option>
+                <option value="monthly">Monthly</option>
+                <option value="quarterly">Quarterly</option>
+                <option value="annually">Annually</option>
+            </select>
+
+            <label for="taxation" class="toggle-switch">Taxation</label>
+            <input type="checkbox" id="taxation" name="taxation" value="enabled">
+
+        </section>
+
+        <section class="expenditures" id="expenditures">
+            <!-- Add icon here -->
+            <h2>Expenditures</h2>
+
+            <section class="expenditures-left">
+                <label for="expenditures-type">Type: </label>
+                <select name="type" id="expenditures-type">
+                    <option value="fixed">Fixed</option>
+                    <option value="variable">Variable</option>
+                </select>
+
+                <label for="expenditures-category">Category: </label>
+                <select name="category" id="expenditures-category">
+                    <option value="rent">Rent</option>
+                    <option value="groceries">Groceries</option>
+                    <option value="electricity">Electricity</option>
+                    <option value="water">Water</option>
+                    <option value="gas">Gas</option>
+                    <option value="dining">Dining</option>
+                    <option value="entertainment">Entertainment</option>
+                    <option value="travel">Travel</option>
+                    <option value="shopping">Shopping</option>
+                    <option value="gifts">Gifts</option>
+                </select>
+
+                <label for="expenditure-amount">Amount: </label>
+                <input type="number" name="expenditure-amount" id="expenditure-amount">
+            </section>
+
+            <section class="expenditures-right">
+                <label for="expenditure-date">Date: </label>
+                <input type="date" name="expenditure-date" id="expenditure-date">
+
+                <label for="expenditure-desc">Description: </label>
+                <textarea name="expenditure-desc" id="expenditure-desc" rows="3"></textarea>
+            </section>
+
+            <button id="submit-expenditure-record">Submit Expenditure Record</button>
+        </section>
+
+        <section class="investments" id="investments">
+            <!-- Add icon here -->
+            <h2>Investments</h2>
+            <section class="investments-left">
+                <label for="investment-type">Type: </label>
+                <select name="investment-type" id="investment-type">
+                    <option value="simple">Simple interest</option>
+                    <option value="compound">Compound interest</option>
+                </select>
+
+                <label for="investment-rate">Rate per annum: </label>
+                <input name="investment-rate" id="investment-rate" type="number">
+
+                <label for="investment-years">Years: </label>
+                <input name="investment-years" id="investment-years" type="number">
+
+                <label for="investment-amount">Amount: </label>
+                <input name="investment-amount" id="investment-amount" type="number">
+            </section>
+
+            <section class="investments-right">
+                <label for="investment-date">Date: </label>
+                <input id="investment-date" name="investment-date" type="date">
+
+                <label for="investment-desc">Description: </label>
+                <textarea id="investment-desc" name="investment-desc" rows="3"></textarea>
+            </section>
+
+            <button id="submit-investment-record">Submit Investment Record</button>
+        </section>
+
+        <section class="loans" id="loans">
+            <!-- Add icon here -->
+            <h2>Loans</h2>
+            <section class="loans-left">
+                <label for="loan-type">Type: </label>
+                <select name="loan-type" id="loan-type">
+                    <option value="simple">Simple</option>
+                    <option value="reducible">Reducible</option>
+                </select>
+
+                <label for="loan-rate">Rate per annum: </label>
+                <input name="loan-rate" id="loan-rate" type="number">
+
+                <label for="loan-years">Years</label>
+                <input name="loan-years" id="loan-years" type="number">
+
+                <label for="loan-amount">Amount: </label>
+                <input name="loan-amount" id="loan-amount" type="number">
+            </section>
+
+            <section class="loans-right">
+                <label for="loan-date">Date: </label>
+                <input name="loan-date" id="loan-date" type="date">
+
+                <label for="loan-desc">Description: </label>
+                <textarea name="loan-desc" id="loan-desc" rows="3"></textarea>
+            </section>
+
+            <button id="submit-loan-record">Submit Loan Record</button>
+        </section>
+
+        <section class="history" id="history">
+            <!-- Add icon here -->
+        </section>
+    </body>
+</html>
